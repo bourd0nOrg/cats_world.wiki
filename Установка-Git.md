@@ -20,4 +20,14 @@ usage: git [--version] [--help] [-C <path>] [-c name=value]
 ```  
 
 Если сообщение вывелось - все установилось **правильно**
+
+Также необходимо последовательно выполнить команды
+```
+git config --global user.name "John Doe"
+```
+```
+git config --global user.email johndoe@example.com
+```
+В первой вместо "John Doe" указываем свое Фамилия Имя через пробел на **английском языке**.
+Во 2ой команде вместо johndoe@example.com надо указать свой email
  
