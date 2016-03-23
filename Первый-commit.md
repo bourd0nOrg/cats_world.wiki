@@ -82,5 +82,27 @@ commit - это внесение определенных изменений в 
    ```
    Username for 'https://github.com':
    ```
-   Вводим логин, нажимаем Enter.
-   Далее выскочит окошко с просьбой ввести пароль в сервисе https://github.com/. Вводим и нажимаме 
+   Вводим логин, нажимаем Enter.  
+   Далее выскочит окошко с просьбой ввести пароль в сервисе https://github.com/. Вводим и нажимаем ОК.
+   После этого в командную строку должно написаться примерно так:
+   ```
+   Counting objects: 3, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 319 bytes | 0 bytes/s, done.
+Total 3 (delta 1), reused 0 (delta 0)
+To https://github.com/bourd0n/cats_world.git
+ * [new branch]      add_contr_bourd0n -> add_contr_bourd0n
+Branch add_contr_bourd0n set up to track remote branch add_contr_bourd0n from origin.
+   ```
+Если это написалось значит все ОК, иначе лучше перепроверить шаги.
+
+11. Заходим сюда : https://github.com/bourd0n/cats_world/pulls. Нажимаем зеленую кнопку "New Pull Request"
+
+12. Выбираем base=master, compare=add_contr_<my_name>. Должна появится зеленая кнопка "Create Pull Request". Нажимаем
+
+13. Немного прокручиваем вниз и еще раз нажимаем зеленую кнопку "Create Pull Request"
+
+**В результате тут: https://github.com/bourd0n/cats_world/pulls должен появится в табличке строка "Add bourd0n as contributor". Если это произошло, значит вы успешно выполнили это задание! Поздравляю!**
+
+Как раз по этим появившимся строчкам я буду понимать, кто сделал задание, а кто нет.
