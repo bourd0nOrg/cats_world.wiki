@@ -81,9 +81,9 @@ Branch master set up to track remote branch master from origin.
    ```
 Если это написалось значит все ОК, иначе лучше перепроверить шаги.
 
-11. Заходим сюда : https://github.com/<my_login>/cats_world/pulls, где <my_login> - ваш логин на GitHub'e. Нажимаем зеленую кнопку "New Pull Request"
+11. Заходим сюда : `https://github.com/<my_login>/cats_world/pulls`, где <my_login> - ваш логин на GitHub'e. Нажимаем зеленую кнопку "New Pull Request"
 
-12. Скорее всего ничего менять не надо будет, но на всякий случай: выбираем base fork=bourd0nOrg/cats_world, base=master, head fork=<my_login>/cats_world, compare=master. Должна появится зеленая кнопка "Create Pull Request". Нажимаем
+12. Скорее всего ничего менять не надо будет, но на всякий случай: выбираем `base fork=bourd0nOrg/cats_world, base=master, head fork=<my_login>/cats_world, compare=master`. Должна появится зеленая кнопка "Create Pull Request". Нажимаем
 
 13. Немного прокручиваем вниз и еще раз нажимаем зеленую кнопку "Create Pull Request". Если она неактивна надо в поле Title ввести название вашего запроса на добавления кода (какой-то осмысленный текст)
 
