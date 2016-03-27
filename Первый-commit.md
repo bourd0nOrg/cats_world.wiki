@@ -52,7 +52,7 @@ commit - это внесение определенных изменений в 
    ```
    Должны получить примерно такой вывод:
    ```
-[master fcdbb2b] test
+[master fcdbb2b] Add bourd0n as contributor
  1 file changed, 1 insertion(+), 1 deletion(-)
 
    ```
